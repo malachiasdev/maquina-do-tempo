@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h1 {
+    margin-top: 40px;
+    color: #4a004e;
+    text-align: center;
+}
+
+#inicio {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.card-tempo {
+    background: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.card-tempo:hover {
+    transform: scale(1.03);
+}
+
+#data {
+    color: #b3005e;
+    margin-bottom: 15px;
+}
+
+#foto {
+    width: 220px;
+    height: auto;
+    border-radius: 15px;
+    margin: 0 auto 15px auto;
+    display: block;
+}
+
+
+#legenda {
+    font-size: 14px;
+    color: #444;
+    line-height: 1.5;
+}
+
+.controles {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #b3005e;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: #ff4da6;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
